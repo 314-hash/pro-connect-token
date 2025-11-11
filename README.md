@@ -162,13 +162,13 @@ RATE=10000
 ## 📚 License
 
 This project is licensed under the **MIT License**.
-© 2025 **ProConnect Labs / Raya Global Ventures**
+© 2025 **ProConnect Labs**
 
 ---
 
 ## 🔗 Official Links
 
-* 🌐 Website:  *(coming soon)*
+* 🌐 Website: [https://pro--connect.com/]
 * 💻 GitHub: [https://github.com/proconnectlabs] 
 * 📄 Whitepaper: [Whitepaper ProConnect v2] 
 * 🧠 Developer Docs: /docs (in progress)
