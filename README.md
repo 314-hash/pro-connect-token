@@ -1,10 +1,4 @@
-Perfect ✅ — here’s your **final static `README.md`**, fully polished and ready to drop into your GitHub repository root.
-It’s formatted for clean rendering on GitHub (Markdown + emojis supported) and aligns with professional Web3 project documentation standards.
-
----
-
-```markdown
-# 🪙 ProConnect Token (PCT)
+ # 🪙 ProConnect Token (PCT)
 
 ### Next-Generation Web3 Ecosystem for Collaboration, Staking, and AI-Driven Governance
 
@@ -174,15 +168,11 @@ This project is licensed under the **MIT License**.
 
 ## 🔗 Official Links
 
-* 🌐 Website: [https://proconnect.ai](https://proconnect.ai) *(coming soon)*
-* 💻 GitHub: [https://github.com/proconnectlabs](https://github.com/proconnectlabs)
-* 📄 Whitepaper: [Whitepaper ProConnect v2](./Whitepaper%20ProConnect%20v2.pdf)
+* 🌐 Website:  *(coming soon)*
+* 💻 GitHub: [https://github.com/proconnectlabs] 
+* 📄 Whitepaper: [Whitepaper ProConnect v2] 
 * 🧠 Developer Docs: /docs (in progress)
 
 ```
 
 ---
-
-Would you like me to **auto-generate a `/docs/` folder** next — containing one Markdown file per contract (`PCTToken.md`, `PresaleLaunch.md`, etc.) with full function documentation and inheritance diagrams?  
-That would make your GitHub look like a complete **developer portal** for ProConnect.
-```
